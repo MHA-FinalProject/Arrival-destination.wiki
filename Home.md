@@ -16,8 +16,7 @@
 המשחק מיועד למחשב רגיל.
 
 
-![TheFactory picture](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/e51aa962-66e9-43bc-8158-01f06b5542eb)
-
+![image](https://github.com/MHA-FinalProject/Arrival-destination/assets/118104946/04423344-d65c-4bde-98dc-73f60bc72789)
 
 ---
 
