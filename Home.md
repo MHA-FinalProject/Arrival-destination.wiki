@@ -1,6 +1,6 @@
 <div dir='rtl' lang='he'>
 
-# The Factory
+# Arrival destination
 ### סלוגן: 
 מכשולים ואתגרים, עם מעברים יצירתיים - המפעל לא יתפקד בלעדיך!
 
