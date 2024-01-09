@@ -113,9 +113,9 @@
 
 ![WhatsApp Image 2024-01-09 at 14 51 32_8075f50e](https://github.com/MHA-FinalProject/Arrival-destination/assets/118104946/e3a5647e-9519-4d56-bbca-4b54e9f0de86)
 
-3. my tiny tower - נמצא בחנות play
+3. Car Driving School Simulator - נמצא ב AppStore
 
-![WhatsApp Image 2024-01-08 at 23 18 20_38b455ee](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/4ebf9f2d-bb58-472b-921a-6bbb7c17ed65)
+![WhatsApp Image 2024-01-09 at 14 56 31_78e52dc5](https://github.com/MHA-FinalProject/Arrival-destination/assets/118104946/9bea23b3-9e75-4e84-b6ea-d84386dd0c8b)
 
 * המשחק שלנו משלב התגברות על מכשולים תוך יצירת מוצר עבור המפעל, כלומר על השחקן לחשוב אילו משאבים יעזרו לו להתגבר על המכשולים ובכך להצליח במשימה. 
 המשחק שלנו מונגש יותר למבוגרים ופחות לצעירים בכך שכל דבר בעולם המשחק(חפץ, משאב, מילים וכו) יוצגו באופן מודגש וגדול בנוסף יותר איטי.
