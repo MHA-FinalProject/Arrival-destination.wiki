@@ -109,9 +109,9 @@
 
 ![image](https://github.com/MHA-FinalProject/Arrival-destination/assets/118104946/81e203e0-1f2c-46da-8d0a-dfceed510f2d)
 
-2. מפעל לייצור סופגניות - נמצא ב AppStore
+2. משחק רכב עירוני: נהיגה בכביש - נמצא בחנות play
 
-![WhatsApp Image 2024-01-08 at 23 11 19_bd80157a](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/770dcad1-febf-4ede-9955-c625b35fdf1d)
+![WhatsApp Image 2024-01-09 at 14 51 32_8075f50e](https://github.com/MHA-FinalProject/Arrival-destination/assets/118104946/e3a5647e-9519-4d56-bbca-4b54e9f0de86)
 
 3. my tiny tower - נמצא בחנות play
 
